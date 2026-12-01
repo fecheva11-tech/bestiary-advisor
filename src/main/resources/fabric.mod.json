@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "bestiaryadvisor",
+	"version": "${version}",
+	"name": "Bestiary Advisor",
+	"description": "Shows which SkyBlock bestiary mob will finish its next tier fastest. Display-only.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.example.bestiaryadvisor.BestiaryAdvisor"],
+		"modmenu": ["com.example.bestiaryadvisor.ModMenuIntegration"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
